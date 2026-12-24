@@ -1,15 +1,14 @@
 {
- "date": "2026-12-23",
- "sunrise": "07:26",
- "frames": 7,
+ "date": "2026-12-24",
+ "sunrise": "07:27",
+ "frames": 6,
  "times": [
   "06:50",
-  "07:05",
+  "07:10",
   "07:35",
-  "08:05",
+  "08:10",
   "08:40",
-  "09:10",
-  "09:35"
+  "09:10"
  ],
  "place": "Lake Michigan at South Haven",
  "source": "NOAA Great Lakes Environmental Research Laboratory, South Haven lighthouse camera (South Beach view)",
